@@ -1,0 +1,286 @@
+{
+ "name": "Riverton",
+ "description": "A harbor city split by a river; weights are minutes of driving.",
+ "nodes": [
+  {
+   "id": "HB",
+   "name": "Harbor",
+   "x": 0,
+   "y": 0
+  },
+  {
+   "id": "FM",
+   "name": "Fish Market",
+   "x": 3,
+   "y": 0
+  },
+  {
+   "id": "OT",
+   "name": "Old Town",
+   "x": 6,
+   "y": 0
+  },
+  {
+   "id": "ST",
+   "name": "Station",
+   "x": 9,
+   "y": 1
+  },
+  {
+   "id": "LH",
+   "name": "Lighthouse",
+   "x": 0,
+   "y": 3
+  },
+  {
+   "id": "CH",
+   "name": "City Hall",
+   "x": 3,
+   "y": 3
+  },
+  {
+   "id": "MK",
+   "name": "Market Sq",
+   "x": 6,
+   "y": 3
+  },
+  {
+   "id": "UN",
+   "name": "University",
+   "x": 10,
+   "y": 4
+  },
+  {
+   "id": "WB",
+   "name": "West Bridge",
+   "x": 1,
+   "y": 6
+  },
+  {
+   "id": "EB",
+   "name": "East Bridge",
+   "x": 7,
+   "y": 6
+  },
+  {
+   "id": "MI",
+   "name": "Mill",
+   "x": 0,
+   "y": 9
+  },
+  {
+   "id": "PK",
+   "name": "Park",
+   "x": 3,
+   "y": 8
+  },
+  {
+   "id": "MU",
+   "name": "Museum",
+   "x": 6,
+   "y": 9
+  },
+  {
+   "id": "ZO",
+   "name": "Zoo",
+   "x": 9,
+   "y": 8
+  },
+  {
+   "id": "AP",
+   "name": "Airport",
+   "x": 1,
+   "y": 12
+  },
+  {
+   "id": "HL",
+   "name": "Hillside",
+   "x": 9,
+   "y": 12
+  },
+  {
+   "id": "SD",
+   "name": "Stadium",
+   "x": 5,
+   "y": 12
+  }
+ ],
+ "edges": [
+  {
+   "from": "HB",
+   "to": "FM",
+   "weight": 3.6,
+   "name": "Dock Rd"
+  },
+  {
+   "from": "FM",
+   "to": "OT",
+   "weight": 3.6,
+   "name": "Dock Rd"
+  },
+  {
+   "from": "OT",
+   "to": "ST",
+   "weight": 4.11,
+   "name": "Rail Ave"
+  },
+  {
+   "from": "HB",
+   "to": "LH",
+   "weight": 4.2,
+   "name": "Cliff Rd"
+  },
+  {
+   "from": "FM",
+   "to": "CH",
+   "weight": 3.3,
+   "name": "Main St"
+  },
+  {
+   "from": "OT",
+   "to": "MK",
+   "weight": 3.3,
+   "name": "Market St"
+  },
+  {
+   "from": "ST",
+   "to": "UN",
+   "weight": 4.11,
+   "name": "College Rd"
+  },
+  {
+   "from": "LH",
+   "to": "CH",
+   "weight": 3.6,
+   "name": "Bay St"
+  },
+  {
+   "from": "CH",
+   "to": "MK",
+   "weight": 3.0,
+   "name": "Central Ave"
+  },
+  {
+   "from": "MK",
+   "to": "UN",
+   "weight": 5.77,
+   "name": "Elm St"
+  },
+  {
+   "from": "LH",
+   "to": "WB",
+   "weight": 4.74,
+   "name": "Shore Ln"
+  },
+  {
+   "from": "CH",
+   "to": "WB",
+   "weight": 4.69,
+   "name": "Main St"
+  },
+  {
+   "from": "MK",
+   "to": "EB",
+   "weight": 3.79,
+   "name": "Market St"
+  },
+  {
+   "from": "UN",
+   "to": "EB",
+   "weight": 5.77,
+   "name": "Ring Rd"
+  },
+  {
+   "from": "WB",
+   "to": "PK",
+   "weight": 5.66,
+   "name": "West Bridge"
+  },
+  {
+   "from": "EB",
+   "to": "MU",
+   "weight": 6.32,
+   "name": "East Bridge"
+  },
+  {
+   "from": "EB",
+   "to": "ZO",
+   "weight": 6.22,
+   "name": "Zoo Way"
+  },
+  {
+   "from": "WB",
+   "to": "MI",
+   "weight": 4.43,
+   "name": "Mill Ln"
+  },
+  {
+   "from": "MI",
+   "to": "PK",
+   "weight": 4.11,
+   "name": "Garden Rd"
+  },
+  {
+   "from": "PK",
+   "to": "MU",
+   "weight": 3.48,
+   "name": "Museum Mile"
+  },
+  {
+   "from": "MU",
+   "to": "ZO",
+   "weight": 3.79,
+   "name": "Museum Mile"
+  },
+  {
+   "from": "MI",
+   "to": "AP",
+   "weight": 4.74,
+   "name": "Airport Rd"
+  },
+  {
+   "from": "PK",
+   "to": "SD",
+   "weight": 6.26,
+   "name": "Arena Rd"
+  },
+  {
+   "from": "MU",
+   "to": "SD",
+   "weight": 4.11,
+   "name": "Arena Rd"
+  },
+  {
+   "from": "ZO",
+   "to": "HL",
+   "weight": 6.0,
+   "name": "Hill Rd"
+  },
+  {
+   "from": "AP",
+   "to": "SD",
+   "weight": 5.2,
+   "name": "North Blvd"
+  },
+  {
+   "from": "SD",
+   "to": "HL",
+   "weight": 5.2,
+   "name": "North Blvd"
+  },
+  {
+   "from": "ST",
+   "to": "ZO",
+   "weight": 4.9,
+   "name": "Express Hwy",
+   "oneway": true
+  },
+  {
+   "from": "OT",
+   "to": "CH",
+   "weight": 4.24,
+   "name": "Old Town Loop",
+   "oneway": true
+  }
+ ]
+}

@@ -1,0 +1,99 @@
+{
+ "name": "Courier Rebates",
+ "description": "Costs in dollars; negative edges are paid pickups. One-way, no negative cycles.",
+ "nodes": [
+  {
+   "id": "DEPOT",
+   "name": "Depot",
+   "x": 0,
+   "y": 2
+  },
+  {
+   "id": "A",
+   "name": "Bakery",
+   "x": 3,
+   "y": 0
+  },
+  {
+   "id": "B",
+   "name": "Pharmacy",
+   "x": 3,
+   "y": 4
+  },
+  {
+   "id": "C",
+   "name": "Print Shop",
+   "x": 6,
+   "y": 0
+  },
+  {
+   "id": "D",
+   "name": "Florist",
+   "x": 6,
+   "y": 4
+  },
+  {
+   "id": "HQ",
+   "name": "Client HQ",
+   "x": 9,
+   "y": 2
+  }
+ ],
+ "edges": [
+  {
+   "from": "DEPOT",
+   "to": "A",
+   "weight": 4,
+   "oneway": true
+  },
+  {
+   "from": "DEPOT",
+   "to": "B",
+   "weight": 2,
+   "oneway": true
+  },
+  {
+   "from": "B",
+   "to": "A",
+   "weight": 1,
+   "oneway": true
+  },
+  {
+   "from": "A",
+   "to": "C",
+   "weight": -3,
+   "name": "paid pickup",
+   "oneway": true
+  },
+  {
+   "from": "B",
+   "to": "D",
+   "weight": 5,
+   "oneway": true
+  },
+  {
+   "from": "C",
+   "to": "D",
+   "weight": 2,
+   "oneway": true
+  },
+  {
+   "from": "D",
+   "to": "HQ",
+   "weight": 1,
+   "oneway": true
+  },
+  {
+   "from": "C",
+   "to": "HQ",
+   "weight": 6,
+   "oneway": true
+  },
+  {
+   "from": "D",
+   "to": "B",
+   "weight": 1,
+   "oneway": true
+  }
+ ]
+}

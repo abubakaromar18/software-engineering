@@ -1,0 +1,14 @@
+service: checkout
+replicas: 3
+image: registry.local/checkout:1.5.0
+resources:
+  cpu: 250m
+  memory: 256Mi
+env:
+  LOG_LEVEL: info
+  FEATURE_FLAGS: "cart-v2,express-pay"
+  PAYMENT_TIMEOUT_MS: 3000
+healthcheck:
+  path: /healthz
+  interval: 10s
+  timeout: 2s

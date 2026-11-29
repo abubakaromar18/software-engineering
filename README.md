@@ -63,3 +63,4 @@ The full list of 183 projects is in [PROJECTS.md](PROJECTS.md).
 | 034 | [Binary Heap & Priority Queue](projects/034-binary-heap-priority-queue/) | C++20 | Starter |
 | 035 | [Bloom Filter & Count-Min Sketch](projects/035-bloom-filter-count-min-sketch/) | Python | Intermediate |
 | 036 | [Graph Route Planner](projects/036-graph-route-planner/) | Python | Intermediate |
+| 037 | [Diff Tool (Myers)](projects/037-diff-tool-myers/) | Go | Advanced |

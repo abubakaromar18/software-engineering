@@ -49,7 +49,7 @@ Format: `NNN | Title | Language/stack | Level | Area | Description`
 - [x] 035 | Bloom Filter & Count-Min Sketch | Python | Intermediate | Data structures | Probabilistic structures with tunable error rates and empirical accuracy charts → [folder](projects/035-bloom-filter-count-min-sketch/)
 ### Week 6 · Algorithms in practice
 - [x] 036 | Graph Route Planner | Python | Intermediate | Algorithms | Dijkstra, A* and Bellman-Ford on a city graph with path visualization in the terminal → [folder](projects/036-graph-route-planner/)
-- [ ] 037 | Diff Tool (Myers) | Go | Advanced | Algorithms | Line diff using the Myers algorithm with unified diff output and tests against known cases
+- [x] 037 | Diff Tool (Myers) | Go | Advanced | Algorithms | Line diff using the Myers algorithm with unified diff output and tests against known cases → [folder](projects/037-diff-tool-myers/)
 - [ ] 038 | Rate-Limited Job Scheduler | Kotlin | Intermediate | Algorithms | Topological sort for dependencies plus interval scheduling for resources
 - [ ] 039 | Text Search Engine | Rust | Advanced | Algorithms | Inverted index with tokenization, TF-IDF/BM25 ranking and phrase queries
 - [ ] 040 | Huffman Compressor | C | Intermediate | Algorithms | File compressor/decompressor with bit I/O and round-trip tests

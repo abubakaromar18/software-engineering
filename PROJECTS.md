@@ -50,7 +50,7 @@ Format: `NNN | Title | Language/stack | Level | Area | Description`
 ### Week 6 · Algorithms in practice
 - [x] 036 | Graph Route Planner | Python | Intermediate | Algorithms | Dijkstra, A* and Bellman-Ford on a city graph with path visualization in the terminal → [folder](projects/036-graph-route-planner/)
 - [x] 037 | Diff Tool (Myers) | Go | Advanced | Algorithms | Line diff using the Myers algorithm with unified diff output and tests against known cases → [folder](projects/037-diff-tool-myers/)
-- [ ] 038 | Rate-Limited Job Scheduler | Kotlin | Intermediate | Algorithms | Topological sort for dependencies plus interval scheduling for resources
+- [x] 038 | Rate-Limited Job Scheduler | Kotlin | Intermediate | Algorithms | Topological sort for dependencies plus interval scheduling for resources → [folder](projects/038-rate-limited-job-scheduler/)
 - [ ] 039 | Text Search Engine | Rust | Advanced | Algorithms | Inverted index with tokenization, TF-IDF/BM25 ranking and phrase queries
 - [ ] 040 | Huffman Compressor | C | Intermediate | Algorithms | File compressor/decompressor with bit I/O and round-trip tests
 - [ ] 041 | Dynamic Programming Workbench | Python | Starter | Algorithms | Knapsack, edit distance, LIS with memoized vs tabulated versions and timing comparisons

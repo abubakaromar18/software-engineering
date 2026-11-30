@@ -1,0 +1,18 @@
+# Nightly ETL: pull from a rate-limited partner API, transform on a small worker pool,
+# load into a database with a single writer connection, then build reports.
+resource partner-api capacity=2 rate=3/10    # at most 3 calls started in any 10 ticks
+resource worker      capacity=3
+resource warehouse   capacity=1 bucket=2/4   # one writer; burst of 2 loads, then 1 per 4 ticks
+
+job fetch-orders    duration=4 uses=partner-api
+job fetch-customers duration=3 uses=partner-api
+job fetch-products  duration=2 uses=partner-api
+job fetch-invoices  duration=5 uses=partner-api
+job clean-orders    duration=6 uses=worker      after=fetch-orders
+job clean-customers duration=2 uses=worker      after=fetch-customers
+job join-sales      duration=5 uses=worker:2    after=clean-orders,clean-customers,fetch-products
+job reconcile       duration=8 uses=worker      after=fetch-invoices
+job load-sales      duration=3 uses=warehouse   after=join-sales
+job load-ledger     duration=2 uses=warehouse   after=reconcile
+job daily-report    duration=2 uses=worker      after=load-sales,load-ledger priority=10
+job send-digest     duration=1                  after=daily-report

@@ -1,0 +1,4 @@
+# Deliberately broken: build -> test -> package -> build.
+job build   duration=2 after=package
+job test    duration=1 after=build
+job package duration=1 after=test

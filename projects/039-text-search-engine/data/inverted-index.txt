@@ -1,0 +1,7 @@
+Inverted Indexes
+
+An inverted index maps every term to the list of documents that contain it.
+That list is called a posting list. Postings are kept sorted by document id,
+so intersecting the lists for two terms is a linear merge. Storing word
+positions in each posting makes phrase queries possible: the engine checks
+that the terms appear next to each other and in the right order.

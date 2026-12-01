@@ -1,0 +1,6 @@
+TF-IDF
+
+Term frequency times inverse document frequency weights a term by how often
+it appears in a document and how rare it is across the collection. Rare terms
+carry more information than common ones. Classic TF-IDF ranking has no length
+normalisation, which tends to favour long documents.

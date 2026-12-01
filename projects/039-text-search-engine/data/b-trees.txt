@@ -1,0 +1,6 @@
+B-Trees
+
+A B-tree is a balanced search tree designed for disks. Each node holds many
+keys, so the tree stays shallow and a lookup touches only a few pages.
+Databases use B-trees for indexes because they support range scans in sorted
+order, which an inverted index or a hash table cannot do efficiently.

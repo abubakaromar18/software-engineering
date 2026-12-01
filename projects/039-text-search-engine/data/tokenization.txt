@@ -1,0 +1,6 @@
+Tokenization and Stemming
+
+Before indexing, text is split into tokens, lower-cased and filtered against
+a stopword list. A stemmer then strips suffixes so that "indexing", "indexed"
+and "indexes" all become the same term. The same analysis must run on queries,
+otherwise query terms would never match the indexed terms.

@@ -1,0 +1,7 @@
+Posting List Compression
+
+Posting lists for common terms can be huge. Delta encoding stores the gap
+between consecutive document ids instead of the ids themselves, and variable
+byte encoding then writes small gaps in a single byte. Compressed postings
+make the index smaller and often faster to scan, because less data has to be
+read from memory or disk.

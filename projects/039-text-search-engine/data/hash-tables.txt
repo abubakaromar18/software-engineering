@@ -1,0 +1,6 @@
+Hash Tables
+
+A hash table stores key-value pairs in an array of buckets. A hash function
+picks the bucket for each key. Collisions are handled by chaining or by open
+addressing. Lookups take constant time on average, which is why the term
+dictionary of a search engine is often a hash table.

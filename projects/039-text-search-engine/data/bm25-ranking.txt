@@ -1,0 +1,7 @@
+BM25 Ranking
+
+BM25 is the ranking function used by most modern search engines. It extends
+TF-IDF with two ideas. Term frequency saturates, so the tenth occurrence of a
+term adds far less than the second. Document length is normalised, so a short
+document that mentions a term twice can outrank a long document that mentions
+it three times. The parameters k1 and b tune both effects.

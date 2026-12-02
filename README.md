@@ -66,3 +66,4 @@ The full list of 183 projects is in [PROJECTS.md](PROJECTS.md).
 | 037 | [Diff Tool (Myers)](projects/037-diff-tool-myers/) | Go | Advanced |
 | 038 | [Rate-Limited Job Scheduler](projects/038-rate-limited-job-scheduler/) | Kotlin | Intermediate |
 | 039 | [Text Search Engine](projects/039-text-search-engine/) | Rust | Advanced |
+| 040 | [Huffman Compressor](projects/040-huffman-compressor/) | C | Intermediate |

@@ -54,7 +54,7 @@ Format: `NNN | Title | Language/stack | Level | Area | Description`
 - [x] 039 | Text Search Engine | Rust | Advanced | Algorithms | Inverted index with tokenization, TF-IDF/BM25 ranking and phrase queries → [folder](projects/039-text-search-engine/)
 - [x] 040 | Huffman Compressor | C | Intermediate | Algorithms | File compressor/decompressor with bit I/O and round-trip tests → [folder](projects/040-huffman-compressor/)
 - [x] 041 | Dynamic Programming Workbench | Python | Starter | Algorithms | Knapsack, edit distance, LIS with memoized vs tabulated versions and timing comparisons → [folder](projects/041-dynamic-programming-workbench/)
-- [ ] 042 | Sudoku Solver with Constraint Propagation | TypeScript | Intermediate | Algorithms | Backtracking + constraint propagation solver with a web UI
+- [x] 042 | Sudoku Solver with Constraint Propagation | TypeScript | Intermediate | Algorithms | Backtracking + constraint propagation solver with a web UI → [folder](projects/042-sudoku-solver-with-constraint-propagation/)
 ### Week 7 · API design
 - [ ] 043 | REST API Done Right | Python (FastAPI) | Intermediate | API design | Resource API with pagination, filtering, ETags, problem+json errors and OpenAPI docs
 - [ ] 044 | GraphQL Server | TypeScript (Apollo) | Intermediate | API design | Schema-first GraphQL API with DataLoader batching to fix N+1 queries

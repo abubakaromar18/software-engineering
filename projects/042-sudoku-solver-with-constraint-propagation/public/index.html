@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Sudoku Solver</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main>
+      <h1>Sudoku Solver</h1>
+      <p class="lede">Constraint propagation (naked &amp; hidden singles) + MRV backtracking.</p>
+
+      <div id="grid" role="grid" aria-label="Sudoku grid"></div>
+      <p id="status" role="status" aria-live="polite"></p>
+      <p id="stats"></p>
+
+      <section class="controls">
+        <label>Sample <select id="sample"><option value="">choose...</option></select></label>
+        <button id="generate" type="button">New puzzle</button>
+        <label>Propagation <select id="level"></select></label>
+        <label>Speed <input id="speed" type="range" min="2" max="200" value="40" /></label>
+      </section>
+      <section class="controls">
+        <button id="hint" type="button">Hint</button>
+        <button id="animate" type="button">Animate solve</button>
+        <button id="solve" type="button" class="primary">Solve</button>
+        <button id="reset" type="button">Clear entries</button>
+      </section>
+      <section class="io">
+        <textarea id="import" rows="2" spellcheck="false" placeholder="Paste 81 characters (digits, . or 0 for empty)"></textarea>
+        <div>
+          <button id="load" type="button">Load</button>
+          <button id="export" type="button">Export</button>
+        </div>
+      </section>
+    </main>
+    <script type="module" src="/js/web/app.js"></script>
+  </body>
+</html>

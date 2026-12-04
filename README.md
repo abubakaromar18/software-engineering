@@ -68,3 +68,4 @@ The full list of 183 projects is in [PROJECTS.md](PROJECTS.md).
 | 039 | [Text Search Engine](projects/039-text-search-engine/) | Rust | Advanced |
 | 040 | [Huffman Compressor](projects/040-huffman-compressor/) | C | Intermediate |
 | 041 | [Dynamic Programming Workbench](projects/041-dynamic-programming-workbench/) | Python | Starter |
+| 042 | [Sudoku Solver with Constraint Propagation](projects/042-sudoku-solver-with-constraint-propagation/) | TypeScript | Intermediate |

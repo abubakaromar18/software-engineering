@@ -1,0 +1,45 @@
+:root {
+  --bg: #f7f7f5; --fg: #1d1d1f; --muted: #6b6b70; --line: #c9c9cf; --bold: #1d1d1f;
+  --given: #1d1d1f; --entry: #2457c5; --conflict-bg: #fde2e1; --conflict: #b42318; --hl: #fff2b3;
+  --btn: #ffffff; --primary: #2457c5;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #161618; --fg: #ececf0; --muted: #9a9aa2; --line: #3a3a40; --bold: #c9c9cf;
+    --given: #ececf0; --entry: #8ab4ff; --conflict-bg: #4a1f1d; --conflict: #ff8a80; --hl: #4a4220;
+    --btn: #232327; --primary: #4f7de0;
+  }
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--fg); font: 15px/1.4 system-ui, sans-serif; }
+main { max-width: 520px; margin: 0 auto; padding: 24px 16px; }
+h1 { margin: 0 0 4px; font-size: 24px; }
+.lede { margin: 0 0 16px; color: var(--muted); }
+#grid {
+  display: grid; grid-template-columns: repeat(9, 1fr); width: 100%; aspect-ratio: 1;
+  border: 2px solid var(--bold);
+}
+.cell {
+  width: 100%; height: 100%; min-width: 0; border: 0; border-right: 1px solid var(--line);
+  border-bottom: 1px solid var(--line); text-align: center; font-size: clamp(16px, 5vw, 24px);
+  background: transparent; color: var(--entry); caret-color: transparent; outline: none;
+}
+.cell:focus { background: color-mix(in srgb, var(--primary) 15%, transparent); }
+.cell.box-right { border-right: 2px solid var(--bold); }
+.cell.box-bottom { border-bottom: 2px solid var(--bold); }
+.cell.given { color: var(--given); font-weight: 600; }
+.cell.conflict { background: var(--conflict-bg); color: var(--conflict); }
+.cell.highlight { background: var(--hl); }
+#status { min-height: 1.4em; margin: 12px 0 2px; font-weight: 500; }
+#stats { min-height: 1.4em; margin: 0 0 12px; color: var(--muted); font-size: 13px; }
+.controls { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-bottom: 10px; }
+label { display: flex; gap: 6px; align-items: center; color: var(--muted); }
+button, select, textarea {
+  font: inherit; color: var(--fg); background: var(--btn); border: 1px solid var(--line); border-radius: 6px;
+}
+button { padding: 6px 12px; cursor: pointer; }
+button.primary { background: var(--primary); border-color: var(--primary); color: #fff; }
+select { padding: 5px 6px; }
+.io { display: flex; gap: 8px; align-items: flex-start; }
+.io textarea { flex: 1; min-width: 0; padding: 6px; font-family: ui-monospace, monospace; font-size: 12px; }
+.io div { display: flex; flex-direction: column; gap: 6px; }

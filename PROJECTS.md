@@ -56,7 +56,7 @@ Format: `NNN | Title | Language/stack | Level | Area | Description`
 - [x] 041 | Dynamic Programming Workbench | Python | Starter | Algorithms | Knapsack, edit distance, LIS with memoized vs tabulated versions and timing comparisons → [folder](projects/041-dynamic-programming-workbench/)
 - [x] 042 | Sudoku Solver with Constraint Propagation | TypeScript | Intermediate | Algorithms | Backtracking + constraint propagation solver with a web UI → [folder](projects/042-sudoku-solver-with-constraint-propagation/)
 ### Week 7 · API design
-- [ ] 043 | REST API Done Right | Python (FastAPI) | Intermediate | API design | Resource API with pagination, filtering, ETags, problem+json errors and OpenAPI docs
+- [x] 043 | REST API Done Right | Python (FastAPI) | Intermediate | API design | Resource API with pagination, filtering, ETags, problem+json errors and OpenAPI docs → [folder](projects/043-rest-api-done-right/)
 - [ ] 044 | GraphQL Server | TypeScript (Apollo) | Intermediate | API design | Schema-first GraphQL API with DataLoader batching to fix N+1 queries
 - [ ] 045 | gRPC Service | Go | Intermediate | API design | Protobuf-defined service with unary and streaming RPCs, deadlines and interceptors
 - [ ] 046 | API Versioning Strategies | C# (ASP.NET Core) | Intermediate | API design | Same API versioned by URL, header and media type with deprecation headers

@@ -1,0 +1,129 @@
+"""
+A music catalog: artists release albums, albums contain tracks and collect reviews.
+
+The schema is the contract. It is written first, kept in this file, and the
+TypeScript resolvers are written to satisfy it (schema-first design).
+"""
+schema {
+  query: Query
+  mutation: Mutation
+}
+
+"An ISO-8601 timestamp in UTC, e.g. 2026-01-31T12:00:00.000Z."
+scalar DateTime
+
+enum Genre {
+  ROCK
+  JAZZ
+  ELECTRONIC
+  HIP_HOP
+  CLASSICAL
+}
+
+type Query {
+  "Look up one artist. Returns null when the id is unknown."
+  artist(id: ID!): Artist
+  "Every artist, ordered by name."
+  artists: [Artist!]!
+  "Look up one album. Returns null when the id is unknown."
+  album(id: ID!): Album
+  "Cursor-paginated albums (Relay connection), newest release first."
+  albums(first: Int = 10, after: String, genre: Genre): AlbumConnection!
+}
+
+type Mutation {
+  "Add a review to an album. Validation problems come back in `userErrors`."
+  addReview(input: AddReviewInput!): AddReviewPayload!
+  "Delete a review by id. Unknown ids come back in `userErrors`."
+  deleteReview(id: ID!): DeleteReviewPayload!
+}
+
+type Artist {
+  id: ID!
+  name: String!
+  country: String!
+  "Albums by this artist, oldest first."
+  albums: [Album!]!
+  albumCount: Int!
+}
+
+type Album {
+  id: ID!
+  title: String!
+  genre: Genre!
+  releaseYear: Int!
+  artist: Artist!
+  "Tracks in running order."
+  tracks: [Track!]!
+  "Sum of all track durations."
+  durationSeconds: Int!
+  "Reviews, newest first."
+  reviews: [Review!]!
+  "Mean rating rounded to two decimals, or null when there are no reviews."
+  averageRating: Float
+}
+
+type Track {
+  id: ID!
+  number: Int!
+  title: String!
+  durationSeconds: Int!
+  album: Album!
+}
+
+type Review {
+  id: ID!
+  "1 to 5 stars."
+  rating: Int!
+  body: String!
+  reviewer: String!
+  createdAt: DateTime!
+  album: Album!
+}
+
+type AlbumConnection {
+  edges: [AlbumEdge!]!
+  pageInfo: PageInfo!
+  "Albums matching the filter, across all pages."
+  totalCount: Int!
+}
+
+type AlbumEdge {
+  cursor: String!
+  node: Album!
+}
+
+type PageInfo {
+  hasNextPage: Boolean!
+  endCursor: String
+}
+
+input AddReviewInput {
+  albumId: ID!
+  rating: Int!
+  body: String!
+  reviewer: String!
+}
+
+"A problem with the caller's input, reported as data rather than as a GraphQL error."
+type UserError {
+  "Path to the offending input field, e.g. [\"input\", \"rating\"]."
+  field: [String!]!
+  message: String!
+  code: UserErrorCode!
+}
+
+enum UserErrorCode {
+  NOT_FOUND
+  INVALID
+}
+
+type AddReviewPayload {
+  review: Review
+  userErrors: [UserError!]!
+}
+
+type DeleteReviewPayload {
+  deletedId: ID
+  userErrors: [UserError!]!
+}

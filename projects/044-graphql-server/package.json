@@ -1,0 +1,30 @@
+{
+  "name": "graphql-server-dataloader",
+  "version": "1.0.0",
+  "description": "Schema-first GraphQL API (Apollo Server) for a music catalog, using per-request DataLoaders to turn N+1 queries into batched lookups",
+  "type": "module",
+  "license": "MIT",
+  "private": true,
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "coverage": "vitest run --coverage",
+    "start": "npm run build && node dist/main.js",
+    "demo": "npm run build && node dist/demo.js"
+  },
+  "dependencies": {
+    "@apollo/server": "^5.5.4",
+    "dataloader": "^2.2.3",
+    "graphql": "^16.15.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.7",
+    "@vitest/coverage-v8": "^2.1.9",
+    "typescript": "^5.9.3",
+    "vitest": "^2.1.9"
+  }
+}

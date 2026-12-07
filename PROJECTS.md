@@ -58,7 +58,7 @@ Format: `NNN | Title | Language/stack | Level | Area | Description`
 ### Week 7 · API design
 - [x] 043 | REST API Done Right | Python (FastAPI) | Intermediate | API design | Resource API with pagination, filtering, ETags, problem+json errors and OpenAPI docs → [folder](projects/043-rest-api-done-right/)
 - [x] 044 | GraphQL Server | TypeScript (Apollo) | Intermediate | API design | Schema-first GraphQL API with DataLoader batching to fix N+1 queries → [folder](projects/044-graphql-server/)
-- [ ] 045 | gRPC Service | Go | Intermediate | API design | Protobuf-defined service with unary and streaming RPCs, deadlines and interceptors
+- [x] 045 | gRPC Service | Go | Intermediate | API design | Protobuf-defined service with unary and streaming RPCs, deadlines and interceptors → [folder](projects/045-grpc-service/)
 - [ ] 046 | API Versioning Strategies | C# (ASP.NET Core) | Intermediate | API design | Same API versioned by URL, header and media type with deprecation headers
 - [ ] 047 | Rate Limiter Middleware | Go | Intermediate | API design | Token bucket, leaky bucket and sliding window limiters with tests and benchmarks
 - [ ] 048 | Idempotency Keys | Java 21 (Spring Boot) | Intermediate | API design | Payment endpoint safe to retry using idempotency keys and stored responses

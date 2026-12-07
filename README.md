@@ -71,3 +71,4 @@ The full list of 183 projects is in [PROJECTS.md](PROJECTS.md).
 | 042 | [Sudoku Solver with Constraint Propagation](projects/042-sudoku-solver-with-constraint-propagation/) | TypeScript | Intermediate |
 | 043 | [REST API Done Right](projects/043-rest-api-done-right/) | Python (FastAPI) | Intermediate |
 | 044 | [GraphQL Server](projects/044-graphql-server/) | TypeScript (Apollo) | Intermediate |
+| 045 | [gRPC Service](projects/045-grpc-service/) | Go | Intermediate |

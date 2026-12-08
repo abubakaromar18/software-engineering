@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!--
+    A small, dependency-free API versioning library built on the ASP.NET Core
+    shared framework: version readers (URL segment, header, media type),
+    a version catalog with deprecation/sunset policy, a middleware that
+    resolves and advertises versions, and an endpoint MatcherPolicy that
+    picks the handler for the requested version.
+  -->
+  <ItemGroup>
+    <FrameworkReference Include="Microsoft.AspNetCore.App" />
+  </ItemGroup>
+  <ItemGroup>
+    <InternalsVisibleTo Include="ApiVersioning.Tests" />
+    <InternalsVisibleTo Include="OfflineTestHost" />
+  </ItemGroup>
+</Project>

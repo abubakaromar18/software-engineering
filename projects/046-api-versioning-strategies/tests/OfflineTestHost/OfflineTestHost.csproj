@@ -1,0 +1,24 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!--
+    Runs the xUnit test sources without NuGet: the same *.cs files from
+    ApiVersioning.Tests are compiled against MiniXunit.cs, a tiny shim that
+    implements the subset of the xUnit API the suite uses. Used by run-tests.sh
+    when api.nuget.org is unreachable (offline machines, locked-down CI).
+  -->
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <RootNamespace>OfflineTestHost</RootNamespace>
+    <!-- Test names use underscores; inline expected arrays read better than static fields. -->
+    <NoWarn>$(NoWarn);CA1707;CA1720;CA1861;CA2007</NoWarn>
+  </PropertyGroup>
+  <ItemGroup>
+    <FrameworkReference Include="Microsoft.AspNetCore.App" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="../ApiVersioning.Tests/**/*.cs" Exclude="../ApiVersioning.Tests/obj/**;../ApiVersioning.Tests/bin/**" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="../../src/ApiVersioning/ApiVersioning.csproj" />
+    <ProjectReference Include="../../src/CustomerApi/CustomerApi.csproj" />
+  </ItemGroup>
+</Project>

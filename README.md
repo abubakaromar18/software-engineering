@@ -72,3 +72,4 @@ The full list of 183 projects is in [PROJECTS.md](PROJECTS.md).
 | 043 | [REST API Done Right](projects/043-rest-api-done-right/) | Python (FastAPI) | Intermediate |
 | 044 | [GraphQL Server](projects/044-graphql-server/) | TypeScript (Apollo) | Intermediate |
 | 045 | [gRPC Service](projects/045-grpc-service/) | Go | Intermediate |
+| 046 | [API Versioning Strategies](projects/046-api-versioning-strategies/) | C# (ASP.NET Core) | Intermediate |

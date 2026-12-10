@@ -74,3 +74,4 @@ The full list of 183 projects is in [PROJECTS.md](PROJECTS.md).
 | 045 | [gRPC Service](projects/045-grpc-service/) | Go | Intermediate |
 | 046 | [API Versioning Strategies](projects/046-api-versioning-strategies/) | C# (ASP.NET Core) | Intermediate |
 | 047 | [Rate Limiter Middleware](projects/047-rate-limiter-middleware/) | Go | Intermediate |
+| 048 | [Idempotency Keys](projects/048-idempotency-keys/) | Java 21 (Spring Boot) | Intermediate |

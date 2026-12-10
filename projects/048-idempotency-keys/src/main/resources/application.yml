@@ -1,0 +1,11 @@
+spring:
+  application:
+    name: idempotency-keys
+  mvc:
+    problemdetails:
+      enabled: true   # RFC 9457 problem+json for framework errors (missing header, bad body...)
+
+idempotency:
+  retention: 24h        # how long a key is remembered after first use
+  lock-lease: 30s       # how long an in-flight request may hold a key before it can be taken over
+  purge-interval-ms: 300000

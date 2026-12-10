@@ -61,7 +61,7 @@ Format: `NNN | Title | Language/stack | Level | Area | Description`
 - [x] 045 | gRPC Service | Go | Intermediate | API design | Protobuf-defined service with unary and streaming RPCs, deadlines and interceptors → [folder](projects/045-grpc-service/)
 - [x] 046 | API Versioning Strategies | C# (ASP.NET Core) | Intermediate | API design | Same API versioned by URL, header and media type with deprecation headers → [folder](projects/046-api-versioning-strategies/)
 - [x] 047 | Rate Limiter Middleware | Go | Intermediate | API design | Token bucket, leaky bucket and sliding window limiters with tests and benchmarks → [folder](projects/047-rate-limiter-middleware/)
-- [ ] 048 | Idempotency Keys | Java 21 (Spring Boot) | Intermediate | API design | Payment endpoint safe to retry using idempotency keys and stored responses
+- [x] 048 | Idempotency Keys | Java 21 (Spring Boot) | Intermediate | API design | Payment endpoint safe to retry using idempotency keys and stored responses → [folder](projects/048-idempotency-keys/)
 - [ ] 049 | Webhook Delivery System | Node (TypeScript) | Advanced | API design | Signed webhooks with retries, exponential backoff, dead-letter list and replay
 ### Week 8 · Databases & persistence
 - [ ] 050 | Schema Migrations Tool | Python | Intermediate | Databases | Versioned up/down SQL migrations with checksums and a migration history table (SQLite)

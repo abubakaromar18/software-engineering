@@ -1,0 +1,25 @@
+{
+  "name": "webhook-delivery-system",
+  "version": "1.0.0",
+  "description": "Signed webhook delivery with retries, exponential backoff with jitter, a dead-letter list and replay",
+  "type": "module",
+  "license": "MIT",
+  "private": true,
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "coverage": "vitest run --coverage",
+    "start": "npm run build && node dist/main.js",
+    "demo": "npm run build && node dist/demo.js"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.7",
+    "@vitest/coverage-v8": "^2.1.9",
+    "typescript": "^5.9.3",
+    "vitest": "^2.1.9"
+  }
+}

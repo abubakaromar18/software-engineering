@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!--
+    Use cases plus the persistence ports they depend on (repositories, unit of work).
+    Deliberately has no reference to EF Core: implementations live in adapter projects.
+  -->
+  <PropertyGroup>
+    <RootNamespace>Shop.Application</RootNamespace>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../Shop.Domain/Shop.Domain.csproj" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,11 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Demo composition root: wires the use cases to the EF Core / SQLite adapter. -->
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <RootNamespace>Shop.Cli</RootNamespace>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../Shop.Application/Shop.Application.csproj" />
+    <ProjectReference Include="../Shop.Infrastructure.EfCore/Shop.Infrastructure.EfCore.csproj" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!--
+    In-memory implementation of the persistence ports, used as a test double. It keeps the
+    same semantics as the EF Core adapter (staged changes, atomic commit, identity map,
+    optimistic concurrency), which the shared contract tests verify against both.
+  -->
+  <PropertyGroup>
+    <RootNamespace>Shop.Persistence.InMemory</RootNamespace>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../Shop.Application/Shop.Application.csproj" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,25 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!--
+    Re-runs the shared unit-of-work contract against the EF Core adapter on SQLite (an
+    in-memory, shared-cache database per test), plus EF-specific mapping tests.
+  -->
+  <PropertyGroup>
+    <IsPackable>false</IsPackable>
+    <IsTestProject>true</IsTestProject>
+    <NoWarn>$(NoWarn);CA1707;CA1861;CA2007</NoWarn>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.NET.Test.Sdk" Version="17.11.1" />
+    <PackageReference Include="xunit" Version="2.9.2" />
+    <PackageReference Include="xunit.runner.visualstudio" Version="2.8.2" />
+  </ItemGroup>
+  <ItemGroup>
+    <!-- Share the contract and helpers as source, rather than referencing another test assembly. -->
+    <Compile Include="../Shop.Tests/Persistence/UnitOfWorkContract.cs" Link="Shared/UnitOfWorkContract.cs" />
+    <Compile Include="../Shop.Tests/Support/TestSupport.cs" Link="Shared/TestSupport.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="../../src/Shop.Application/Shop.Application.csproj" />
+    <ProjectReference Include="../../src/Shop.Infrastructure.EfCore/Shop.Infrastructure.EfCore.csproj" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,15 @@
+services:
+  postgres:
+    build: ./docker
+    image: qolab-postgres:16
+    environment:
+      POSTGRES_PASSWORD: postgres   # local lab only — not a real credential
+    ports:
+      - "5432:5432"
+    # Small, fixed memory settings so plans are comparable across machines.
+    command: ["postgres", "-c", "shared_buffers=128MB", "-c", "work_mem=4MB", "-c", "random_page_cost=1.1"]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres"]
+      interval: 2s
+      timeout: 3s
+      retries: 30

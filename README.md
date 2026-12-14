@@ -78,3 +78,4 @@ The full list of 183 projects is in [PROJECTS.md](PROJECTS.md).
 | 049 | [Webhook Delivery System](projects/049-webhook-delivery-system/) | Node (TypeScript) | Advanced |
 | 050 | [Schema Migrations Tool](projects/050-schema-migrations-tool/) | Python | Intermediate |
 | 051 | [Repository & Unit of Work](projects/051-repository-and-unit-of-work/) | C# (.NET 8, EF Core) | Intermediate |
+| 052 | [Query Optimization Lab](projects/052-query-optimization-lab/) | SQL (PostgreSQL) | Intermediate |

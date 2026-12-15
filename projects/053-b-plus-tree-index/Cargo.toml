@@ -1,0 +1,30 @@
+[package]
+name = "bptree"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.89" # std::fs::File::try_lock
+description = "A disk-backed B+ tree index: slotted pages, buffer pool and crash-safe commits"
+license = "MIT"
+publish = false
+
+# The library and CLI are deliberately dependency-free, so every on-disk byte
+# is produced by code in this crate.
+[dependencies]
+
+[dev-dependencies]
+proptest = { version = "1", default-features = false, features = ["std"] }
+
+[lib]
+name = "bptree"
+path = "src/lib.rs"
+
+[[bin]]
+name = "bpt"
+path = "src/main.rs"
+
+[lints.rust]
+missing_docs = "warn"
+unsafe_code = "forbid"
+
+[lints.clippy]
+unwrap_used = "deny"

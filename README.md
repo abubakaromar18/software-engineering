@@ -80,3 +80,4 @@ The full list of 183 projects is in [PROJECTS.md](PROJECTS.md).
 | 051 | [Repository & Unit of Work](projects/051-repository-and-unit-of-work/) | C# (.NET 8, EF Core) | Intermediate |
 | 052 | [Query Optimization Lab](projects/052-query-optimization-lab/) | SQL (PostgreSQL) | Intermediate |
 | 053 | [B+ Tree Index](projects/053-b-plus-tree-index/) | Rust | Advanced |
+| 054 | [LSM Key-Value Store](projects/054-lsm-key-value-store/) | Go | Advanced |

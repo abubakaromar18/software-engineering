@@ -68,7 +68,7 @@ Format: `NNN | Title | Language/stack | Level | Area | Description`
 - [x] 051 | Repository & Unit of Work | C# (.NET 8, EF Core) | Intermediate | Databases | Persistence patterns with transactional unit of work and in-memory test doubles → [folder](projects/051-repository-and-unit-of-work/)
 - [x] 052 | Query Optimization Lab | SQL (PostgreSQL) | Intermediate | Databases | Seeded dataset, slow queries, EXPLAIN ANALYZE before/after indexes, documented findings → [folder](projects/052-query-optimization-lab/)
 - [x] 053 | B+ Tree Index | Rust | Advanced | Databases | Disk-page B+ tree with insert, delete, range scan and persistence to a file → [folder](projects/053-b-plus-tree-index/)
-- [ ] 054 | LSM Key-Value Store | Go | Advanced | Databases | Memtable, WAL, SSTables and compaction for a small embedded KV store
+- [x] 054 | LSM Key-Value Store | Go | Advanced | Databases | Memtable, WAL, SSTables and compaction for a small embedded KV store → [folder](projects/054-lsm-key-value-store/)
 - [ ] 055 | Transaction Isolation Demo | Java 21 + PostgreSQL | Intermediate | Databases | Reproduce dirty reads, lost updates and write skew; fix with isolation levels and locking
 - [ ] 056 | Optimistic Locking Inventory | TypeScript (Prisma) | Starter | Databases | Version-column optimistic concurrency with conflict handling and tests
 

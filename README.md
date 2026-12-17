@@ -81,3 +81,4 @@ The full list of 183 projects is in [PROJECTS.md](PROJECTS.md).
 | 052 | [Query Optimization Lab](projects/052-query-optimization-lab/) | SQL (PostgreSQL) | Intermediate |
 | 053 | [B+ Tree Index](projects/053-b-plus-tree-index/) | Rust | Advanced |
 | 054 | [LSM Key-Value Store](projects/054-lsm-key-value-store/) | Go | Advanced |
+| 055 | [Transaction Isolation Demo](projects/055-transaction-isolation-demo/) | Java 21 + PostgreSQL | Intermediate |

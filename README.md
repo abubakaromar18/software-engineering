@@ -82,3 +82,4 @@ The full list of 183 projects is in [PROJECTS.md](PROJECTS.md).
 | 053 | [B+ Tree Index](projects/053-b-plus-tree-index/) | Rust | Advanced |
 | 054 | [LSM Key-Value Store](projects/054-lsm-key-value-store/) | Go | Advanced |
 | 055 | [Transaction Isolation Demo](projects/055-transaction-isolation-demo/) | Java 21 + PostgreSQL | Intermediate |
+| 056 | [Optimistic Locking Inventory](projects/056-optimistic-locking-inventory/) | TypeScript (Prisma) | Starter |

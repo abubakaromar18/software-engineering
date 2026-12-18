@@ -1,0 +1,32 @@
+{
+  "name": "optimistic-locking-inventory",
+  "version": "1.0.0",
+  "description": "Version-column optimistic concurrency for an inventory service, with conflict detection, retries and an audit trail (TypeScript + Prisma)",
+  "type": "module",
+  "license": "MIT",
+  "private": true,
+  "engines": {
+    "node": ">=20.19"
+  },
+  "scripts": {
+    "generate": "prisma generate",
+    "migrate": "prisma migrate deploy",
+    "build": "prisma generate && tsc -p tsconfig.build.json",
+    "typecheck": "prisma generate && tsc --noEmit",
+    "pretest": "prisma generate",
+    "test": "vitest run",
+    "demo": "npm run build && node dist/demo.js"
+  },
+  "dependencies": {
+    "@prisma/adapter-better-sqlite3": "7.10.1",
+    "@prisma/client": "7.10.1",
+    "better-sqlite3": "12.11.1"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "^7.6.13",
+    "@types/node": "^22.20.7",
+    "prisma": "7.10.1",
+    "typescript": "^5.9.3",
+    "vitest": "^2.1.9"
+  }
+}

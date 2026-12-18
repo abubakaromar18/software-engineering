@@ -70,7 +70,7 @@ Format: `NNN | Title | Language/stack | Level | Area | Description`
 - [x] 053 | B+ Tree Index | Rust | Advanced | Databases | Disk-page B+ tree with insert, delete, range scan and persistence to a file → [folder](projects/053-b-plus-tree-index/)
 - [x] 054 | LSM Key-Value Store | Go | Advanced | Databases | Memtable, WAL, SSTables and compaction for a small embedded KV store → [folder](projects/054-lsm-key-value-store/)
 - [x] 055 | Transaction Isolation Demo | Java 21 + PostgreSQL | Intermediate | Databases | Reproduce dirty reads, lost updates and write skew; fix with isolation levels and locking → [folder](projects/055-transaction-isolation-demo/)
-- [ ] 056 | Optimistic Locking Inventory | TypeScript (Prisma) | Starter | Databases | Version-column optimistic concurrency with conflict handling and tests
+- [x] 056 | Optimistic Locking Inventory | TypeScript (Prisma) | Starter | Databases | Version-column optimistic concurrency with conflict handling and tests → [folder](projects/056-optimistic-locking-inventory/)
 
 ## Month 3 — Architecture & concurrency
 ### Week 9 · Architecture styles

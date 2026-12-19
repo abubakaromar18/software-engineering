@@ -83,3 +83,4 @@ The full list of 183 projects is in [PROJECTS.md](PROJECTS.md).
 | 054 | [LSM Key-Value Store](projects/054-lsm-key-value-store/) | Go | Advanced |
 | 055 | [Transaction Isolation Demo](projects/055-transaction-isolation-demo/) | Java 21 + PostgreSQL | Intermediate |
 | 056 | [Optimistic Locking Inventory](projects/056-optimistic-locking-inventory/) | TypeScript (Prisma) | Starter |
+| 057 | [Hexagonal Architecture Bank](projects/057-hexagonal-architecture-bank/) | Java 21 | Intermediate |

@@ -1,0 +1,19 @@
+# Optional: run the JDBC adapter against PostgreSQL instead of embedded H2.
+#   docker compose up -d
+#   ./run.sh --persistence=jdbc --jdbc-url=jdbc:postgresql://localhost:5432/bank \
+#            --jdbc-user=bank --jdbc-password=bank
+# Local development credentials only.
+services:
+  postgres:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_DB: bank
+      POSTGRES_USER: bank
+      POSTGRES_PASSWORD: bank
+    ports:
+      - "5432:5432"
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U bank -d bank"]
+      interval: 2s
+      timeout: 3s
+      retries: 15

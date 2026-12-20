@@ -1,0 +1,31 @@
+{
+  "name": "clean-architecture-todo",
+  "version": "1.0.0",
+  "description": "A todo service built in four Clean Architecture layers, with the dependency rule enforced by a custom ESLint rule",
+  "type": "module",
+  "license": "MIT",
+  "private": true,
+  "engines": {
+    "node": ">=20.19"
+  },
+  "bin": {
+    "todo": "dist/src/frameworks/cli/main.js"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint .",
+    "test": "vitest run",
+    "check": "npm run typecheck && npm run lint && npm test",
+    "start": "npm run build && node dist/src/frameworks/http/main.js",
+    "cli": "npm run build --silent && node dist/src/frameworks/cli/main.js"
+  },
+  "devDependencies": {
+    "@types/node": "^22.19.0",
+    "eslint": "^10.0.0",
+    "jiti": "^2.7.0",
+    "typescript": "~5.9.3",
+    "typescript-eslint": "^8.76.0",
+    "vitest": "^3.2.7"
+  }
+}

@@ -1,0 +1,6 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <ItemGroup>
+    <ProjectReference Include="../Library.WriteModel/Library.WriteModel.csproj" />
+    <ProjectReference Include="../Library.ReadModel/Library.ReadModel.csproj" />
+  </ItemGroup>
+</Project>

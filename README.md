@@ -85,3 +85,4 @@ The full list of 183 projects is in [PROJECTS.md](PROJECTS.md).
 | 056 | [Optimistic Locking Inventory](projects/056-optimistic-locking-inventory/) | TypeScript (Prisma) | Starter |
 | 057 | [Hexagonal Architecture Bank](projects/057-hexagonal-architecture-bank/) | Java 21 | Intermediate |
 | 058 | [Clean Architecture Todo](projects/058-clean-architecture-todo/) | TypeScript | Intermediate |
+| 059 | [CQRS Library System](projects/059-cqrs-library-system/) | C# (.NET 8) | Advanced |

@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!--
+    Runs the Library.Tests sources without NuGet: the same *.cs files are compiled against
+    MiniXunit.cs, a small shim for the subset of the xUnit API the suite uses, and run by
+    reflection. Used by run-tests.sh when api.nuget.org is unreachable.
+  -->
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <RootNamespace>OfflineTestHost</RootNamespace>
+    <NoWarn>$(NoWarn);CA1707;CA1720;CA1861;CA2007;CA1515</NoWarn>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="../Library.Tests/**/*.cs" Exclude="../Library.Tests/obj/**;../Library.Tests/bin/**" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="../../src/Library.Infrastructure/Library.Infrastructure.csproj" />
+  </ItemGroup>
+</Project>

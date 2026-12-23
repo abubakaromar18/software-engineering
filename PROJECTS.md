@@ -78,7 +78,7 @@ Format: `NNN | Title | Language/stack | Level | Area | Description`
 - [x] 058 | Clean Architecture Todo | TypeScript | Intermediate | Architecture | Entities, use cases, interface adapters and frameworks layers with dependency rule enforced by lint → [folder](projects/058-clean-architecture-todo/)
 - [x] 059 | CQRS Library System | C# (.NET 8) | Advanced | Architecture | Separate command and query models with a projection-updated read store → [folder](projects/059-cqrs-library-system/)
 - [x] 060 | Event-Sourced Shopping Cart | Kotlin | Advanced | Architecture | Event store, aggregates, snapshots and rebuildable projections → [folder](projects/060-event-sourced-shopping-cart/)
-- [ ] 061 | DDD Bounded Contexts | Python | Advanced | Architecture | Ordering and Shipping contexts with aggregates, domain events and an anti-corruption layer
+- [x] 061 | DDD Bounded Contexts | Python | Advanced | Architecture | Ordering and Shipping contexts with aggregates, domain events and an anti-corruption layer → [folder](projects/061-ddd-bounded-contexts/)
 - [ ] 062 | Modular Monolith | Go | Intermediate | Architecture | One deployable with enforced module boundaries and internal APIs
 - [ ] 063 | Architecture Decision Records | Markdown + Node CLI | Starter | Architecture | ADR CLI that creates, links, supersedes and indexes decision records
 ### Week 10 · Concurrency

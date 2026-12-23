@@ -87,3 +87,4 @@ The full list of 183 projects is in [PROJECTS.md](PROJECTS.md).
 | 058 | [Clean Architecture Todo](projects/058-clean-architecture-todo/) | TypeScript | Intermediate |
 | 059 | [CQRS Library System](projects/059-cqrs-library-system/) | C# (.NET 8) | Advanced |
 | 060 | [Event-Sourced Shopping Cart](projects/060-event-sourced-shopping-cart/) | Kotlin | Advanced |
+| 061 | [DDD Bounded Contexts](projects/061-ddd-bounded-contexts/) | Python | Advanced |

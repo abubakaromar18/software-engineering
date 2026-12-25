@@ -1,0 +1,23 @@
+{
+  "name": "adr-cli",
+  "version": "1.0.0",
+  "description": "A dependency-free CLI that creates, links, supersedes, validates and indexes Architecture Decision Records",
+  "type": "module",
+  "license": "MIT",
+  "private": true,
+  "engines": {
+    "node": ">=20.10"
+  },
+  "bin": {
+    "adr": "bin/adr.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    "templates"
+  ],
+  "scripts": {
+    "test": "node --test",
+    "adr": "node bin/adr.js"
+  }
+}

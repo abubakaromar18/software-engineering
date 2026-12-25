@@ -80,7 +80,7 @@ Format: `NNN | Title | Language/stack | Level | Area | Description`
 - [x] 060 | Event-Sourced Shopping Cart | Kotlin | Advanced | Architecture | Event store, aggregates, snapshots and rebuildable projections → [folder](projects/060-event-sourced-shopping-cart/)
 - [x] 061 | DDD Bounded Contexts | Python | Advanced | Architecture | Ordering and Shipping contexts with aggregates, domain events and an anti-corruption layer → [folder](projects/061-ddd-bounded-contexts/)
 - [x] 062 | Modular Monolith | Go | Intermediate | Architecture | One deployable with enforced module boundaries and internal APIs → [folder](projects/062-modular-monolith/)
-- [ ] 063 | Architecture Decision Records | Markdown + Node CLI | Starter | Architecture | ADR CLI that creates, links, supersedes and indexes decision records
+- [x] 063 | Architecture Decision Records | Markdown + Node CLI | Starter | Architecture | ADR CLI that creates, links, supersedes and indexes decision records → [folder](projects/063-architecture-decision-records/)
 ### Week 10 · Concurrency
 - [ ] 064 | Thread Pool from Scratch | C++20 | Advanced | Concurrency | Work-stealing thread pool with futures and graceful shutdown
 - [ ] 065 | Producer-Consumer Pipelines | Go | Intermediate | Concurrency | Fan-out/fan-in pipeline with context cancellation and bounded channels

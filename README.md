@@ -90,3 +90,4 @@ The full list of 183 projects is in [PROJECTS.md](PROJECTS.md).
 | 061 | [DDD Bounded Contexts](projects/061-ddd-bounded-contexts/) | Python | Advanced |
 | 062 | [Modular Monolith](projects/062-modular-monolith/) | Go | Intermediate |
 | 063 | [Architecture Decision Records](projects/063-architecture-decision-records/) | Markdown + Node CLI | Starter |
+| 064 | [Thread Pool from Scratch](projects/064-thread-pool-from-scratch/) | C++20 | Advanced |

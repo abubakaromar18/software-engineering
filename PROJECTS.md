@@ -82,7 +82,7 @@ Format: `NNN | Title | Language/stack | Level | Area | Description`
 - [x] 062 | Modular Monolith | Go | Intermediate | Architecture | One deployable with enforced module boundaries and internal APIs → [folder](projects/062-modular-monolith/)
 - [x] 063 | Architecture Decision Records | Markdown + Node CLI | Starter | Architecture | ADR CLI that creates, links, supersedes and indexes decision records → [folder](projects/063-architecture-decision-records/)
 ### Week 10 · Concurrency
-- [ ] 064 | Thread Pool from Scratch | C++20 | Advanced | Concurrency | Work-stealing thread pool with futures and graceful shutdown
+- [x] 064 | Thread Pool from Scratch | C++20 | Advanced | Concurrency | Work-stealing thread pool with futures and graceful shutdown → [folder](projects/064-thread-pool-from-scratch/)
 - [ ] 065 | Producer-Consumer Pipelines | Go | Intermediate | Concurrency | Fan-out/fan-in pipeline with context cancellation and bounded channels
 - [ ] 066 | Async Web Crawler | Python (asyncio) | Intermediate | Concurrency | Polite concurrent crawler of a local test site with semaphores and robots handling
 - [ ] 067 | Actor Model Chat | Elixir | Intermediate | Concurrency | GenServer-based chat rooms with supervision trees and crash recovery

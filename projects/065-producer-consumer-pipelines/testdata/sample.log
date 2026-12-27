@@ -1,0 +1,10 @@
+2026-12-27T09:00:00Z GET / 200 12ms
+2026-12-27T09:00:01Z GET /api/orders 200 34ms
+2026-12-27T09:00:01Z POST /api/orders 201 88ms
+2026-12-27T09:00:02Z GET /healthz 200 1ms
+2026-12-27T09:00:03Z GET /api/orders/42 404 9ms
+this line is not a log entry
+2026-12-27T09:00:04Z DELETE /api/cart 204 15ms
+2026-12-27T09:00:05Z GET /api/users 500 310ms
+2026-12-27T09:00:06Z GET /static/app.js 304 3ms
+2026-12-27T09:00:07Z PUT /api/users 200 47ms

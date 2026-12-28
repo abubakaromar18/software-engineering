@@ -84,7 +84,7 @@ Format: `NNN | Title | Language/stack | Level | Area | Description`
 ### Week 10 · Concurrency
 - [x] 064 | Thread Pool from Scratch | C++20 | Advanced | Concurrency | Work-stealing thread pool with futures and graceful shutdown → [folder](projects/064-thread-pool-from-scratch/)
 - [x] 065 | Producer-Consumer Pipelines | Go | Intermediate | Concurrency | Fan-out/fan-in pipeline with context cancellation and bounded channels → [folder](projects/065-producer-consumer-pipelines/)
-- [ ] 066 | Async Web Crawler | Python (asyncio) | Intermediate | Concurrency | Polite concurrent crawler of a local test site with semaphores and robots handling
+- [x] 066 | Async Web Crawler | Python (asyncio) | Intermediate | Concurrency | Polite concurrent crawler of a local test site with semaphores and robots handling → [folder](projects/066-async-web-crawler/)
 - [ ] 067 | Actor Model Chat | Elixir | Intermediate | Concurrency | GenServer-based chat rooms with supervision trees and crash recovery
 - [ ] 068 | Lock-Free Queue | Rust | Advanced | Concurrency | Michael-Scott lock-free queue with atomics, loom tests and benchmarks
 - [ ] 069 | Deadlock Detector | Java 21 | Intermediate | Concurrency | Wait-for graph detection on instrumented locks with a reproducible deadlock demo

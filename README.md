@@ -93,3 +93,4 @@ The full list of 183 projects is in [PROJECTS.md](PROJECTS.md).
 | 064 | [Thread Pool from Scratch](projects/064-thread-pool-from-scratch/) | C++20 | Advanced |
 | 065 | [Producer-Consumer Pipelines](projects/065-producer-consumer-pipelines/) | Go | Intermediate |
 | 066 | [Async Web Crawler](projects/066-async-web-crawler/) | Python (asyncio) | Intermediate |
+| 067 | [Actor Model Chat](projects/067-actor-model-chat/) | Elixir | Intermediate |

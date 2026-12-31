@@ -87,7 +87,7 @@ Format: `NNN | Title | Language/stack | Level | Area | Description`
 - [x] 066 | Async Web Crawler | Python (asyncio) | Intermediate | Concurrency | Polite concurrent crawler of a local test site with semaphores and robots handling → [folder](projects/066-async-web-crawler/)
 - [x] 067 | Actor Model Chat | Elixir | Intermediate | Concurrency | GenServer-based chat rooms with supervision trees and crash recovery → [folder](projects/067-actor-model-chat/)
 - [x] 068 | Lock-Free Queue | Rust | Advanced | Concurrency | Michael-Scott lock-free queue with atomics, loom tests and benchmarks → [folder](projects/068-lock-free-queue/)
-- [ ] 069 | Deadlock Detector | Java 21 | Intermediate | Concurrency | Wait-for graph detection on instrumented locks with a reproducible deadlock demo
+- [x] 069 | Deadlock Detector | Java 21 | Intermediate | Concurrency | Wait-for graph detection on instrumented locks with a reproducible deadlock demo → [folder](projects/069-deadlock-detector/)
 - [ ] 070 | Parallel Map-Reduce | Scala | Intermediate | Concurrency | Word-count and log analytics using parallel collections and futures
 ### Week 11 · Distributed systems
 - [ ] 071 | Raft Consensus | Go | Advanced | Distributed systems | Leader election and log replication over simulated network with partition tests

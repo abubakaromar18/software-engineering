@@ -1,0 +1,25 @@
+The lighthouse keeper counted ships the way other people counted sheep.
+Every night he wrote each passing hull into a ledger, one line per ship,
+and every morning he added up the lines to see how busy the harbour had been.
+When the harbour grew, one keeper could no longer count fast enough.
+So the town hired four keepers and gave each of them a stretch of coast.
+Each keeper kept a private tally of the ships he saw, grouped by flag:
+three from the north, two from the south, one strange ship with no flag at all.
+At dawn the four keepers met at the tavern and merged their tallies.
+It did not matter who arrived first, or in which order the tallies were read,
+because adding counts gives the same answer whichever way you group them.
+The mayor called this the keepers' method, and the keepers called it breakfast.
+Later a fifth keeper joined, and later still a tenth, and the method never changed:
+split the coast, count in private, merge the counts, and trust the arithmetic.
+One winter a keeper fell ill and his stretch of coast went dark.
+The others noticed at once, because his tally never arrived at the tavern,
+and the mayor refused to publish a total that was missing a piece.
+Better no answer, she said, than an answer that looks right and is wrong.
+After that the keepers carried lanterns with a second wick,
+and a keeper who finished early would walk over and help a neighbour
+whose stretch of coast had more harbours and more ships to count.
+Nobody planned this; it simply turned out that idle keepers steal work well.
+The ledgers from those years are still in the town hall,
+thousands of lines of ships and flags and tallies,
+and on quiet afternoons children are allowed to count them again,
+each child with a page, each page with a tally, and the totals always agree.

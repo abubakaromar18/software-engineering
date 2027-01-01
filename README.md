@@ -96,3 +96,4 @@ The full list of 183 projects is in [PROJECTS.md](PROJECTS.md).
 | 067 | [Actor Model Chat](projects/067-actor-model-chat/) | Elixir | Intermediate |
 | 068 | [Lock-Free Queue](projects/068-lock-free-queue/) | Rust | Advanced |
 | 069 | [Deadlock Detector](projects/069-deadlock-detector/) | Java 21 | Intermediate |
+| 070 | [Parallel Map-Reduce](projects/070-parallel-map-reduce/) | Scala | Intermediate |

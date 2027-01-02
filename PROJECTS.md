@@ -90,7 +90,7 @@ Format: `NNN | Title | Language/stack | Level | Area | Description`
 - [x] 069 | Deadlock Detector | Java 21 | Intermediate | Concurrency | Wait-for graph detection on instrumented locks with a reproducible deadlock demo → [folder](projects/069-deadlock-detector/)
 - [x] 070 | Parallel Map-Reduce | Scala | Intermediate | Concurrency | Word-count and log analytics using parallel collections and futures → [folder](projects/070-parallel-map-reduce/)
 ### Week 11 · Distributed systems
-- [ ] 071 | Raft Consensus | Go | Advanced | Distributed systems | Leader election and log replication over simulated network with partition tests
+- [x] 071 | Raft Consensus | Go | Advanced | Distributed systems | Leader election and log replication over simulated network with partition tests → [folder](projects/071-raft-consensus/)
 - [ ] 072 | Consistent Hashing Ring | Python | Intermediate | Distributed systems | Ring with virtual nodes; show key movement when nodes join and leave
 - [ ] 073 | Vector Clocks & CRDTs | TypeScript | Advanced | Distributed systems | G-Counter, PN-Counter, OR-Set and LWW register with merge property tests
 - [ ] 074 | Gossip Membership | Rust | Advanced | Distributed systems | SWIM-style failure detection across simulated nodes

@@ -97,3 +97,4 @@ The full list of 183 projects is in [PROJECTS.md](PROJECTS.md).
 | 068 | [Lock-Free Queue](projects/068-lock-free-queue/) | Rust | Advanced |
 | 069 | [Deadlock Detector](projects/069-deadlock-detector/) | Java 21 | Intermediate |
 | 070 | [Parallel Map-Reduce](projects/070-parallel-map-reduce/) | Scala | Intermediate |
+| 071 | [Raft Consensus](projects/071-raft-consensus/) | Go | Advanced |
